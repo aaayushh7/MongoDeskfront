@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Meeting Notes Summarizer</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI Meeting Notes Summarizer</h1>
+    
+    <div class="input-section">
+      <textarea id="transcript" placeholder="Paste meeting transcript" rows="10"></textarea>
+      <input type="text" id="prompt" placeholder="Instructions (e.g. bullet summary)"/>
+      <button id="generate">Generate Summary</button>
+    </div>
+
+    <div class="summary-section">
+      <h2>Summary (editable)</h2>
+      <textarea id="summary" rows="10"></textarea>
+      <button id="send">Send via Email</button>
+    </div>
+
+    <div id="sendForm" class="email-section" style="display:none;">
+      <input type="text" id="recipients" placeholder="Recipient emails, comma-separated"/>
+      <button id="sendEmail">Confirm & Send</button>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
