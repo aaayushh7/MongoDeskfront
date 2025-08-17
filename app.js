@@ -1,7 +1,7 @@
 // Use different backend URLs for development and production
 const backendUrl = window.location.hostname === 'localhost' 
     ? 'http://localhost:8001'
-    : 'https://your-render-app-name.onrender.com';  // You'll replace this with your actual Render URL
+    : 'https://mongo-desk.vercel.app';  // Production backend URL
 
 // Add loading state management
 let isLoading = false;
